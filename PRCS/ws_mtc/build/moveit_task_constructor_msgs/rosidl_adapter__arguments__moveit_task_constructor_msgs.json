@@ -1,0 +1,17 @@
+{
+  "package_name": "moveit_task_constructor_msgs",
+  "non_idl_tuples": [
+    "/pv/ws_mtc/src/moveit_task_constructor/msgs:msg/Property.msg",
+    "/pv/ws_mtc/src/moveit_task_constructor/msgs:msg/Solution.msg",
+    "/pv/ws_mtc/src/moveit_task_constructor/msgs:msg/SolutionInfo.msg",
+    "/pv/ws_mtc/src/moveit_task_constructor/msgs:msg/StageDescription.msg",
+    "/pv/ws_mtc/src/moveit_task_constructor/msgs:msg/StageStatistics.msg",
+    "/pv/ws_mtc/src/moveit_task_constructor/msgs:msg/SubSolution.msg",
+    "/pv/ws_mtc/src/moveit_task_constructor/msgs:msg/SubTrajectory.msg",
+    "/pv/ws_mtc/src/moveit_task_constructor/msgs:msg/TaskDescription.msg",
+    "/pv/ws_mtc/src/moveit_task_constructor/msgs:msg/TaskStatistics.msg",
+    "/pv/ws_mtc/src/moveit_task_constructor/msgs:msg/TrajectoryExecutionInfo.msg",
+    "/pv/ws_mtc/src/moveit_task_constructor/msgs:srv/GetSolution.srv",
+    "/pv/ws_mtc/src/moveit_task_constructor/msgs:action/ExecuteTaskSolution.action"
+  ]
+}

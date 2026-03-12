@@ -1,0 +1,3 @@
+[console_scripts]
+cafe_controller = cafe_turtle.cafe_controller:main
+

@@ -1,0 +1,5 @@
+  File "/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle/cafe_controller.py", line 96
+    ffor client_id in self.batch:
+         ^^^^^^^^^
+SyntaxError: invalid syntax
+

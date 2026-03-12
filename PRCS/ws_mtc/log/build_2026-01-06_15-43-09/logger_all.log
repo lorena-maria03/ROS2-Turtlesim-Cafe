@@ -1,0 +1,340 @@
+[0.143s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--parallel-workers', '1']
+[0.144s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=1, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7ffffe244370>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7ffffe217d60>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7ffffe217d60>>, mixin_verb=('build',))
+[0.266s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.266s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/Gazebo.meta'
+[0.267s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastdds.meta'
+[0.267s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastrtps.meta'
+[0.268s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.268s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.268s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.268s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.268s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.268s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/pv/ws_mtc'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extensions ['ignore', 'ignore_ament_install']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extension 'ignore'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extension 'ignore_ament_install'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extensions ['colcon_pkg']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extension 'colcon_pkg'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extensions ['colcon_meta']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extension 'colcon_meta'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extensions ['ros']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extension 'ros'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extensions ['cmake', 'python']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extension 'cmake'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extension 'python'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extensions ['python_setup_py']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor) by extension 'python_setup_py'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/capabilities) by extensions ['ignore', 'ignore_ament_install']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/capabilities) by extension 'ignore'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/capabilities) by extension 'ignore_ament_install'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/capabilities) by extensions ['colcon_pkg']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/capabilities) by extension 'colcon_pkg'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/capabilities) by extensions ['colcon_meta']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/capabilities) by extension 'colcon_meta'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/capabilities) by extensions ['ros']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/capabilities) by extension 'ros'
+[0.292s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveit_task_constructor/capabilities' with type 'ros.ament_cmake' and name 'moveit_task_constructor_capabilities'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/core) by extensions ['ignore', 'ignore_ament_install']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/core) by extension 'ignore'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/core) by extension 'ignore_ament_install'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/core) by extensions ['colcon_pkg']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/core) by extension 'colcon_pkg'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/core) by extensions ['colcon_meta']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/core) by extension 'colcon_meta'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/core) by extensions ['ros']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/core) by extension 'ros'
+[0.295s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveit_task_constructor/core' with type 'ros.ament_cmake' and name 'moveit_task_constructor_core'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/demo) by extensions ['ignore', 'ignore_ament_install']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/demo) by extension 'ignore'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/demo) by extension 'ignore_ament_install'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/demo) by extensions ['colcon_pkg']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/demo) by extension 'colcon_pkg'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/demo) by extensions ['colcon_meta']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/demo) by extension 'colcon_meta'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/demo) by extensions ['ros']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/demo) by extension 'ros'
+[0.298s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveit_task_constructor/demo' with type 'ros.ament_cmake' and name 'moveit_task_constructor_demo'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/msgs) by extension 'ignore'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/msgs) by extension 'ignore_ament_install'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/msgs) by extensions ['colcon_pkg']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/msgs) by extension 'colcon_pkg'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/msgs) by extensions ['colcon_meta']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/msgs) by extension 'colcon_meta'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/msgs) by extensions ['ros']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/msgs) by extension 'ros'
+[0.300s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveit_task_constructor/msgs' with type 'ros.ament_cmake' and name 'moveit_task_constructor_msgs'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/rviz_marker_tools) by extensions ['ignore', 'ignore_ament_install']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/rviz_marker_tools) by extension 'ignore'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/rviz_marker_tools) by extension 'ignore_ament_install'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/rviz_marker_tools) by extensions ['colcon_pkg']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/rviz_marker_tools) by extension 'colcon_pkg'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/rviz_marker_tools) by extensions ['colcon_meta']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/rviz_marker_tools) by extension 'colcon_meta'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/rviz_marker_tools) by extensions ['ros']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/rviz_marker_tools) by extension 'ros'
+[0.302s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveit_task_constructor/rviz_marker_tools' with type 'ros.ament_cmake' and name 'rviz_marker_tools'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/visualization) by extensions ['ignore', 'ignore_ament_install']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/visualization) by extension 'ignore'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/visualization) by extension 'ignore_ament_install'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/visualization) by extensions ['colcon_pkg']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/visualization) by extension 'colcon_pkg'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/visualization) by extensions ['colcon_meta']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/visualization) by extension 'colcon_meta'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/visualization) by extensions ['ros']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_task_constructor/visualization) by extension 'ros'
+[0.304s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveit_task_constructor/visualization' with type 'ros.ament_cmake' and name 'moveit_task_constructor_visualization'
+[0.304s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.304s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.304s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.304s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.304s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_msgs' build argument 'cmake_args' from command line to 'None'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_msgs' build argument 'cmake_target' from command line to 'None'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.329s] DEBUG:colcon.colcon_core.verb:Building package 'moveit_task_constructor_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/pv/ws_mtc/build/moveit_task_constructor_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/pv/ws_mtc/install/moveit_task_constructor_msgs', 'merge_install': False, 'path': '/pv/ws_mtc/src/moveit_task_constructor/msgs', 'symlink_install': False, 'test_result_base': None}
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'rviz_marker_tools' build argument 'cmake_args' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'rviz_marker_tools' build argument 'cmake_target' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'rviz_marker_tools' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'rviz_marker_tools' build argument 'cmake_clean_cache' from command line to 'False'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'rviz_marker_tools' build argument 'cmake_clean_first' from command line to 'False'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'rviz_marker_tools' build argument 'cmake_force_configure' from command line to 'False'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'rviz_marker_tools' build argument 'ament_cmake_args' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'rviz_marker_tools' build argument 'catkin_cmake_args' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'rviz_marker_tools' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.329s] DEBUG:colcon.colcon_core.verb:Building package 'rviz_marker_tools' with the following arguments: {'ament_cmake_args': None, 'build_base': '/pv/ws_mtc/build/rviz_marker_tools', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/pv/ws_mtc/install/rviz_marker_tools', 'merge_install': False, 'path': '/pv/ws_mtc/src/moveit_task_constructor/rviz_marker_tools', 'symlink_install': False, 'test_result_base': None}
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_core' build argument 'cmake_args' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_core' build argument 'cmake_target' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_core' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_core' build argument 'cmake_clean_cache' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_core' build argument 'cmake_clean_first' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_core' build argument 'cmake_force_configure' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_core' build argument 'ament_cmake_args' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_core' build argument 'catkin_cmake_args' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_core' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.330s] DEBUG:colcon.colcon_core.verb:Building package 'moveit_task_constructor_core' with the following arguments: {'ament_cmake_args': None, 'build_base': '/pv/ws_mtc/build/moveit_task_constructor_core', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/pv/ws_mtc/install/moveit_task_constructor_core', 'merge_install': False, 'path': '/pv/ws_mtc/src/moveit_task_constructor/core', 'symlink_install': False, 'test_result_base': None}
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_capabilities' build argument 'cmake_args' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_capabilities' build argument 'cmake_target' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_capabilities' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_capabilities' build argument 'cmake_clean_cache' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_capabilities' build argument 'cmake_clean_first' from command line to 'False'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_capabilities' build argument 'cmake_force_configure' from command line to 'False'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_capabilities' build argument 'ament_cmake_args' from command line to 'None'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_capabilities' build argument 'catkin_cmake_args' from command line to 'None'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_capabilities' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.331s] DEBUG:colcon.colcon_core.verb:Building package 'moveit_task_constructor_capabilities' with the following arguments: {'ament_cmake_args': None, 'build_base': '/pv/ws_mtc/build/moveit_task_constructor_capabilities', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/pv/ws_mtc/install/moveit_task_constructor_capabilities', 'merge_install': False, 'path': '/pv/ws_mtc/src/moveit_task_constructor/capabilities', 'symlink_install': False, 'test_result_base': None}
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_visualization' build argument 'cmake_args' from command line to 'None'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_visualization' build argument 'cmake_target' from command line to 'None'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_visualization' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_visualization' build argument 'cmake_clean_cache' from command line to 'False'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_visualization' build argument 'cmake_clean_first' from command line to 'False'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_visualization' build argument 'cmake_force_configure' from command line to 'False'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_visualization' build argument 'ament_cmake_args' from command line to 'None'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_visualization' build argument 'catkin_cmake_args' from command line to 'None'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_visualization' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.331s] DEBUG:colcon.colcon_core.verb:Building package 'moveit_task_constructor_visualization' with the following arguments: {'ament_cmake_args': None, 'build_base': '/pv/ws_mtc/build/moveit_task_constructor_visualization', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/pv/ws_mtc/install/moveit_task_constructor_visualization', 'merge_install': False, 'path': '/pv/ws_mtc/src/moveit_task_constructor/visualization', 'symlink_install': False, 'test_result_base': None}
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_demo' build argument 'cmake_args' from command line to 'None'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_demo' build argument 'cmake_target' from command line to 'None'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_demo' build argument 'cmake_clean_first' from command line to 'False'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_demo' build argument 'cmake_force_configure' from command line to 'False'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_demo' build argument 'ament_cmake_args' from command line to 'None'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'moveit_task_constructor_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.332s] DEBUG:colcon.colcon_core.verb:Building package 'moveit_task_constructor_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/pv/ws_mtc/build/moveit_task_constructor_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/pv/ws_mtc/install/moveit_task_constructor_demo', 'merge_install': False, 'path': '/pv/ws_mtc/src/moveit_task_constructor/demo', 'symlink_install': False, 'test_result_base': None}
+[0.332s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.336s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.337s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/pv/ws_mtc/src/moveit_task_constructor/msgs' with build type 'ament_cmake'
+[0.337s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/pv/ws_mtc/src/moveit_task_constructor/msgs'
+[0.349s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.350s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.350s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.407s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/pv/ws_mtc/build/moveit_task_constructor_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /pv/ws_mtc/src/moveit_task_constructor/msgs -DCMAKE_INSTALL_PREFIX=/pv/ws_mtc/install/moveit_task_constructor_msgs
+[7.884s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/pv/ws_mtc/build/moveit_task_constructor_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /pv/ws_mtc/src/moveit_task_constructor/msgs -DCMAKE_INSTALL_PREFIX=/pv/ws_mtc/install/moveit_task_constructor_msgs
+[7.890s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/pv/ws_mtc/build/moveit_task_constructor_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /pv/ws_mtc/build/moveit_task_constructor_msgs -- -j10 -l10
+[27.418s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/pv/ws_mtc/build/moveit_task_constructor_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /pv/ws_mtc/build/moveit_task_constructor_msgs -- -j10 -l10
+[27.473s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/pv/ws_mtc/build/moveit_task_constructor_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /pv/ws_mtc/build/moveit_task_constructor_msgs
+[28.287s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit_task_constructor_msgs)
+[28.288s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/pv/ws_mtc/build/moveit_task_constructor_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /pv/ws_mtc/build/moveit_task_constructor_msgs
+[28.293s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs' for CMake module files
+[28.296s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs' for CMake config files
+[28.302s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_task_constructor_msgs', 'cmake_prefix_path')
+[28.303s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/hook/cmake_prefix_path.ps1'
+[28.305s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/hook/cmake_prefix_path.dsv'
+[28.306s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/hook/cmake_prefix_path.sh'
+[28.308s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs/lib'
+[28.308s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_task_constructor_msgs', 'ld_library_path_lib')
+[28.308s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/hook/ld_library_path_lib.ps1'
+[28.309s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/hook/ld_library_path_lib.dsv'
+[28.309s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/hook/ld_library_path_lib.sh'
+[28.310s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs/bin'
+[28.310s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs/lib/pkgconfig/moveit_task_constructor_msgs.pc'
+[28.311s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs/lib/python3.10/site-packages'
+[28.312s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs/bin'
+[28.312s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/package.ps1'
+[28.313s] INFO:colcon.colcon_core.shell:Creating package descriptor '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/package.dsv'
+[28.314s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/package.sh'
+[28.315s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/package.bash'
+[28.316s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/package.zsh'
+[28.317s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/pv/ws_mtc/install/moveit_task_constructor_msgs/share/colcon-core/packages/moveit_task_constructor_msgs)
+[28.319s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit_task_constructor_msgs)
+[28.319s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs' for CMake module files
+[28.321s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs' for CMake config files
+[28.326s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_task_constructor_msgs', 'cmake_prefix_path')
+[28.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/hook/cmake_prefix_path.ps1'
+[28.326s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/hook/cmake_prefix_path.dsv'
+[28.327s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/hook/cmake_prefix_path.sh'
+[28.328s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs/lib'
+[28.328s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_task_constructor_msgs', 'ld_library_path_lib')
+[28.329s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/hook/ld_library_path_lib.ps1'
+[28.329s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/hook/ld_library_path_lib.dsv'
+[28.330s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/hook/ld_library_path_lib.sh'
+[28.330s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs/bin'
+[28.330s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs/lib/pkgconfig/moveit_task_constructor_msgs.pc'
+[28.330s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs/lib/python3.10/site-packages'
+[28.331s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_msgs/bin'
+[28.331s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/package.ps1'
+[28.332s] INFO:colcon.colcon_core.shell:Creating package descriptor '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/package.dsv'
+[28.332s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/package.sh'
+[28.333s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/package.bash'
+[28.333s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/package.zsh'
+[28.334s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/pv/ws_mtc/install/moveit_task_constructor_msgs/share/colcon-core/packages/moveit_task_constructor_msgs)
+[28.335s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/pv/ws_mtc/src/moveit_task_constructor/rviz_marker_tools' with build type 'ament_cmake'
+[28.335s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/pv/ws_mtc/src/moveit_task_constructor/rviz_marker_tools'
+[28.335s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[28.335s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[28.390s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/pv/ws_mtc/build/rviz_marker_tools': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /pv/ws_mtc/src/moveit_task_constructor/rviz_marker_tools -DCMAKE_INSTALL_PREFIX=/pv/ws_mtc/install/rviz_marker_tools
+[33.524s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/pv/ws_mtc/build/rviz_marker_tools' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /pv/ws_mtc/src/moveit_task_constructor/rviz_marker_tools -DCMAKE_INSTALL_PREFIX=/pv/ws_mtc/install/rviz_marker_tools
+[33.533s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/pv/ws_mtc/build/rviz_marker_tools': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /pv/ws_mtc/build/rviz_marker_tools -- -j10 -l10
+[39.481s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/pv/ws_mtc/build/rviz_marker_tools' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /pv/ws_mtc/build/rviz_marker_tools -- -j10 -l10
+[39.489s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/pv/ws_mtc/build/rviz_marker_tools': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /pv/ws_mtc/build/rviz_marker_tools
+[39.597s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rviz_marker_tools)
+[39.597s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools' for CMake module files
+[39.598s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/pv/ws_mtc/build/rviz_marker_tools' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /pv/ws_mtc/build/rviz_marker_tools
+[39.600s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools' for CMake config files
+[39.602s] Level 1:colcon.colcon_core.shell:create_environment_hook('rviz_marker_tools', 'cmake_prefix_path')
+[39.602s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/hook/cmake_prefix_path.ps1'
+[39.603s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/hook/cmake_prefix_path.dsv'
+[39.604s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/hook/cmake_prefix_path.sh'
+[39.605s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools/lib'
+[39.605s] Level 1:colcon.colcon_core.shell:create_environment_hook('rviz_marker_tools', 'ld_library_path_lib')
+[39.605s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/hook/ld_library_path_lib.ps1'
+[39.606s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/hook/ld_library_path_lib.dsv'
+[39.607s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/hook/ld_library_path_lib.sh'
+[39.607s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools/bin'
+[39.608s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools/lib/pkgconfig/rviz_marker_tools.pc'
+[39.608s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools/lib/python3.10/site-packages'
+[39.608s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools/bin'
+[39.609s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/package.ps1'
+[39.609s] INFO:colcon.colcon_core.shell:Creating package descriptor '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/package.dsv'
+[39.610s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/package.sh'
+[39.610s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/package.bash'
+[39.611s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/package.zsh'
+[39.612s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/pv/ws_mtc/install/rviz_marker_tools/share/colcon-core/packages/rviz_marker_tools)
+[39.613s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rviz_marker_tools)
+[39.614s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools' for CMake module files
+[39.615s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools' for CMake config files
+[39.617s] Level 1:colcon.colcon_core.shell:create_environment_hook('rviz_marker_tools', 'cmake_prefix_path')
+[39.617s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/hook/cmake_prefix_path.ps1'
+[39.618s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/hook/cmake_prefix_path.dsv'
+[39.618s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/hook/cmake_prefix_path.sh'
+[39.619s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools/lib'
+[39.619s] Level 1:colcon.colcon_core.shell:create_environment_hook('rviz_marker_tools', 'ld_library_path_lib')
+[39.620s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/hook/ld_library_path_lib.ps1'
+[39.620s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/hook/ld_library_path_lib.dsv'
+[39.621s] INFO:colcon.colcon_core.shell:Creating environment hook '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/hook/ld_library_path_lib.sh'
+[39.621s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools/bin'
+[39.621s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools/lib/pkgconfig/rviz_marker_tools.pc'
+[39.621s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools/lib/python3.10/site-packages'
+[39.622s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/rviz_marker_tools/bin'
+[39.622s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/package.ps1'
+[39.623s] INFO:colcon.colcon_core.shell:Creating package descriptor '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/package.dsv'
+[39.623s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/package.sh'
+[39.624s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/package.bash'
+[39.624s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/rviz_marker_tools/share/rviz_marker_tools/package.zsh'
+[39.625s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/pv/ws_mtc/install/rviz_marker_tools/share/colcon-core/packages/rviz_marker_tools)
+[39.626s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/pv/ws_mtc/src/moveit_task_constructor/core' with build type 'ament_cmake'
+[39.626s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/pv/ws_mtc/src/moveit_task_constructor/core'
+[39.626s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[39.626s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[39.729s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/pv/ws_mtc/build/moveit_task_constructor_core': AMENT_PREFIX_PATH=/pv/ws_mtc/install/rviz_marker_tools:/pv/ws_mtc/install/moveit_task_constructor_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/pv/ws_mtc/install/rviz_marker_tools:/pv/ws_mtc/install/moveit_task_constructor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/pv/ws_mtc/install/rviz_marker_tools/lib:/pv/ws_mtc/install/moveit_task_constructor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/pv/ws_mtc/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /pv/ws_mtc/src/moveit_task_constructor/core -DCMAKE_INSTALL_PREFIX=/pv/ws_mtc/install/moveit_task_constructor_core
+[59.487s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/pv/ws_mtc/build/moveit_task_constructor_core' returned '0': AMENT_PREFIX_PATH=/pv/ws_mtc/install/rviz_marker_tools:/pv/ws_mtc/install/moveit_task_constructor_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/pv/ws_mtc/install/rviz_marker_tools:/pv/ws_mtc/install/moveit_task_constructor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/pv/ws_mtc/install/rviz_marker_tools/lib:/pv/ws_mtc/install/moveit_task_constructor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/pv/ws_mtc/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /pv/ws_mtc/src/moveit_task_constructor/core -DCMAKE_INSTALL_PREFIX=/pv/ws_mtc/install/moveit_task_constructor_core
+[59.496s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/pv/ws_mtc/build/moveit_task_constructor_core': AMENT_PREFIX_PATH=/pv/ws_mtc/install/rviz_marker_tools:/pv/ws_mtc/install/moveit_task_constructor_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/pv/ws_mtc/install/rviz_marker_tools:/pv/ws_mtc/install/moveit_task_constructor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/pv/ws_mtc/install/rviz_marker_tools/lib:/pv/ws_mtc/install/moveit_task_constructor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/pv/ws_mtc/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /pv/ws_mtc/build/moveit_task_constructor_core -- -j10 -l10
+[185.656s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/pv/ws_mtc/build/moveit_task_constructor_core' returned '2': AMENT_PREFIX_PATH=/pv/ws_mtc/install/rviz_marker_tools:/pv/ws_mtc/install/moveit_task_constructor_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/pv/ws_mtc/install/rviz_marker_tools:/pv/ws_mtc/install/moveit_task_constructor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/pv/ws_mtc/install/rviz_marker_tools/lib:/pv/ws_mtc/install/moveit_task_constructor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/pv/ws_mtc/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /pv/ws_mtc/build/moveit_task_constructor_core -- -j10 -l10
+[185.680s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit_task_constructor_core)
+[185.681s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_core' for CMake module files
+[185.683s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_core' for CMake config files
+[185.688s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_core/bin'
+[185.688s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_core/lib/pkgconfig/moveit_task_constructor_core.pc'
+[185.691s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_core/lib/python3.10/site-packages'
+[185.692s] Level 1:colcon.colcon_core.environment:checking '/pv/ws_mtc/install/moveit_task_constructor_core/bin'
+[185.693s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/moveit_task_constructor_core/share/moveit_task_constructor_core/package.ps1'
+[185.701s] INFO:colcon.colcon_core.shell:Creating package descriptor '/pv/ws_mtc/install/moveit_task_constructor_core/share/moveit_task_constructor_core/package.dsv'
+[185.703s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/moveit_task_constructor_core/share/moveit_task_constructor_core/package.sh'
+[185.705s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/moveit_task_constructor_core/share/moveit_task_constructor_core/package.bash'
+[185.706s] INFO:colcon.colcon_core.shell:Creating package script '/pv/ws_mtc/install/moveit_task_constructor_core/share/moveit_task_constructor_core/package.zsh'
+[185.708s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/pv/ws_mtc/install/moveit_task_constructor_core/share/colcon-core/packages/moveit_task_constructor_core)
+[185.728s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[185.733s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[185.735s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[185.736s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[185.792s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[185.792s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[185.792s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[185.792s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[185.800s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[185.801s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[185.802s] INFO:colcon.colcon_core.shell:Creating prefix script '/pv/ws_mtc/install/local_setup.ps1'
+[185.805s] INFO:colcon.colcon_core.shell:Creating prefix util module '/pv/ws_mtc/install/_local_setup_util_ps1.py'
+[185.808s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/pv/ws_mtc/install/setup.ps1'
+[185.810s] INFO:colcon.colcon_core.shell:Creating prefix script '/pv/ws_mtc/install/local_setup.sh'
+[185.811s] INFO:colcon.colcon_core.shell:Creating prefix util module '/pv/ws_mtc/install/_local_setup_util_sh.py'
+[185.812s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/pv/ws_mtc/install/setup.sh'
+[185.814s] INFO:colcon.colcon_core.shell:Creating prefix script '/pv/ws_mtc/install/local_setup.bash'
+[185.815s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/pv/ws_mtc/install/setup.bash'
+[185.817s] INFO:colcon.colcon_core.shell:Creating prefix script '/pv/ws_mtc/install/local_setup.zsh'
+[185.818s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/pv/ws_mtc/install/setup.zsh'

@@ -1,0 +1,21 @@
+[0.290s] Invoking command in '/ros2_ws/src/cafe_turtle': PYTHONPATH=/ros2_ws/build/cafe_turtle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/cafe_turtle build --build-base /ros2_ws/build/cafe_turtle/build install --record /ros2_ws/build/cafe_turtle/install.log --single-version-externally-managed install_data
+[0.390s] running egg_info
+[0.390s] writing ../../build/cafe_turtle/cafe_turtle.egg-info/PKG-INFO
+[0.391s] writing dependency_links to ../../build/cafe_turtle/cafe_turtle.egg-info/dependency_links.txt
+[0.391s] writing entry points to ../../build/cafe_turtle/cafe_turtle.egg-info/entry_points.txt
+[0.391s] writing requirements to ../../build/cafe_turtle/cafe_turtle.egg-info/requires.txt
+[0.392s] writing top-level names to ../../build/cafe_turtle/cafe_turtle.egg-info/top_level.txt
+[0.393s] reading manifest file '../../build/cafe_turtle/cafe_turtle.egg-info/SOURCES.txt'
+[0.394s] writing manifest file '../../build/cafe_turtle/cafe_turtle.egg-info/SOURCES.txt'
+[0.395s] running build
+[0.395s] running build_py
+[0.397s] running install
+[0.397s] running install_lib
+[0.398s] running install_data
+[0.399s] running install_egg_info
+[0.399s] removing '/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle-0.0.0-py3.10.egg-info' (and everything under it)
+[0.400s] Copying ../../build/cafe_turtle/cafe_turtle.egg-info to /ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle-0.0.0-py3.10.egg-info
+[0.408s] running install_scripts
+[0.419s] Installing cafe_controller script to /ros2_ws/install/cafe_turtle/lib/cafe_turtle
+[0.420s] writing list of installed files to '/ros2_ws/build/cafe_turtle/install.log'
+[0.435s] Invoked command in '/ros2_ws/src/cafe_turtle' returned '0': PYTHONPATH=/ros2_ws/build/cafe_turtle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/cafe_turtle build --build-base /ros2_ws/build/cafe_turtle/build install --record /ros2_ws/build/cafe_turtle/install.log --single-version-externally-managed install_data

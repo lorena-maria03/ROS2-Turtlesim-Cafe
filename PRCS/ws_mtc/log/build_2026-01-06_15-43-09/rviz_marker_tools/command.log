@@ -1,0 +1,6 @@
+Invoking command in '/pv/ws_mtc/build/rviz_marker_tools': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /pv/ws_mtc/src/moveit_task_constructor/rviz_marker_tools -DCMAKE_INSTALL_PREFIX=/pv/ws_mtc/install/rviz_marker_tools
+Invoked command in '/pv/ws_mtc/build/rviz_marker_tools' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /pv/ws_mtc/src/moveit_task_constructor/rviz_marker_tools -DCMAKE_INSTALL_PREFIX=/pv/ws_mtc/install/rviz_marker_tools
+Invoking command in '/pv/ws_mtc/build/rviz_marker_tools': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /pv/ws_mtc/build/rviz_marker_tools -- -j10 -l10
+Invoked command in '/pv/ws_mtc/build/rviz_marker_tools' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /pv/ws_mtc/build/rviz_marker_tools -- -j10 -l10
+Invoking command in '/pv/ws_mtc/build/rviz_marker_tools': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /pv/ws_mtc/build/rviz_marker_tools
+Invoked command in '/pv/ws_mtc/build/rviz_marker_tools' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /pv/ws_mtc/build/rviz_marker_tools

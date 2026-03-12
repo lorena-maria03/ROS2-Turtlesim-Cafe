@@ -1,0 +1,34 @@
+running egg_info
+creating ../../build/cafe_turtle/cafe_turtle.egg-info
+writing ../../build/cafe_turtle/cafe_turtle.egg-info/PKG-INFO
+writing dependency_links to ../../build/cafe_turtle/cafe_turtle.egg-info/dependency_links.txt
+writing entry points to ../../build/cafe_turtle/cafe_turtle.egg-info/entry_points.txt
+writing requirements to ../../build/cafe_turtle/cafe_turtle.egg-info/requires.txt
+writing top-level names to ../../build/cafe_turtle/cafe_turtle.egg-info/top_level.txt
+writing manifest file '../../build/cafe_turtle/cafe_turtle.egg-info/SOURCES.txt'
+reading manifest file '../../build/cafe_turtle/cafe_turtle.egg-info/SOURCES.txt'
+writing manifest file '../../build/cafe_turtle/cafe_turtle.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /ros2_ws/build/cafe_turtle/build
+creating /ros2_ws/build/cafe_turtle/build/lib
+creating /ros2_ws/build/cafe_turtle/build/lib/cafe_turtle
+copying cafe_turtle/cafe_controller.py -> /ros2_ws/build/cafe_turtle/build/lib/cafe_turtle
+copying cafe_turtle/__init__.py -> /ros2_ws/build/cafe_turtle/build/lib/cafe_turtle
+running install
+running install_lib
+creating /ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle
+copying /ros2_ws/build/cafe_turtle/build/lib/cafe_turtle/cafe_controller.py -> /ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle
+copying /ros2_ws/build/cafe_turtle/build/lib/cafe_turtle/__init__.py -> /ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle
+byte-compiling /ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle/cafe_controller.py to cafe_controller.cpython-310.pyc
+byte-compiling /ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /ros2_ws/install/cafe_turtle/share/ament_index
+creating /ros2_ws/install/cafe_turtle/share/ament_index/resource_index
+creating /ros2_ws/install/cafe_turtle/share/ament_index/resource_index/packages
+copying resource/cafe_turtle -> /ros2_ws/install/cafe_turtle/share/ament_index/resource_index/packages
+copying package.xml -> /ros2_ws/install/cafe_turtle/share/cafe_turtle
+running install_egg_info
+Copying ../../build/cafe_turtle/cafe_turtle.egg-info to /ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/ros2_ws/build/cafe_turtle/install.log'

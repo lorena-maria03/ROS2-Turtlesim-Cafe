@@ -1,0 +1,27 @@
+[0.782s] Invoking command in '/pv/ros2_ws/src/cafe_turtle': PYTHONPATH=/pv/ros2_ws/build/cafe_turtle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/cafe_turtle build --build-base /pv/ros2_ws/build/cafe_turtle/build install --record /pv/ros2_ws/build/cafe_turtle/install.log --single-version-externally-managed install_data
+[1.060s] running egg_info
+[1.061s] writing ../../build/cafe_turtle/cafe_turtle.egg-info/PKG-INFO
+[1.062s] writing dependency_links to ../../build/cafe_turtle/cafe_turtle.egg-info/dependency_links.txt
+[1.063s] writing entry points to ../../build/cafe_turtle/cafe_turtle.egg-info/entry_points.txt
+[1.064s] writing requirements to ../../build/cafe_turtle/cafe_turtle.egg-info/requires.txt
+[1.064s] writing top-level names to ../../build/cafe_turtle/cafe_turtle.egg-info/top_level.txt
+[1.068s] reading manifest file '../../build/cafe_turtle/cafe_turtle.egg-info/SOURCES.txt'
+[1.069s] writing manifest file '../../build/cafe_turtle/cafe_turtle.egg-info/SOURCES.txt'
+[1.069s] running build
+[1.070s] running build_py
+[1.070s] copying cafe_turtle/cafe_controller.py -> /pv/ros2_ws/build/cafe_turtle/build/lib/cafe_turtle
+[1.072s] copying cafe_turtle/client_manager.py -> /pv/ros2_ws/build/cafe_turtle/build/lib/cafe_turtle
+[1.074s] running install
+[1.074s] running install_lib
+[1.075s] copying /pv/ros2_ws/build/cafe_turtle/build/lib/cafe_turtle/cafe_controller.py -> /pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle
+[1.077s] copying /pv/ros2_ws/build/cafe_turtle/build/lib/cafe_turtle/client_manager.py -> /pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle
+[1.080s] byte-compiling /pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle/cafe_controller.py to cafe_controller.cpython-310.pyc
+[1.088s] byte-compiling /pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle/client_manager.py to client_manager.cpython-310.pyc
+[1.089s] running install_data
+[1.091s] running install_egg_info
+[1.091s] removing '/pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle-0.0.0-py3.10.egg-info' (and everything under it)
+[1.093s] Copying ../../build/cafe_turtle/cafe_turtle.egg-info to /pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle-0.0.0-py3.10.egg-info
+[1.102s] running install_scripts
+[1.129s] Installing cafe_controller script to /pv/ros2_ws/install/cafe_turtle/lib/cafe_turtle
+[1.130s] writing list of installed files to '/pv/ros2_ws/build/cafe_turtle/install.log'
+[1.151s] Invoked command in '/pv/ros2_ws/src/cafe_turtle' returned '0': PYTHONPATH=/pv/ros2_ws/build/cafe_turtle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/cafe_turtle build --build-base /pv/ros2_ws/build/cafe_turtle/build install --record /pv/ros2_ws/build/cafe_turtle/install.log --single-version-externally-managed install_data

@@ -1,0 +1,25 @@
+running egg_info
+writing ../../build/cafe_turtle/cafe_turtle.egg-info/PKG-INFO
+writing dependency_links to ../../build/cafe_turtle/cafe_turtle.egg-info/dependency_links.txt
+writing entry points to ../../build/cafe_turtle/cafe_turtle.egg-info/entry_points.txt
+writing requirements to ../../build/cafe_turtle/cafe_turtle.egg-info/requires.txt
+writing top-level names to ../../build/cafe_turtle/cafe_turtle.egg-info/top_level.txt
+reading manifest file '../../build/cafe_turtle/cafe_turtle.egg-info/SOURCES.txt'
+writing manifest file '../../build/cafe_turtle/cafe_turtle.egg-info/SOURCES.txt'
+running build
+running build_py
+copying cafe_turtle/cafe_controller.py -> /pv/ros2_ws/build/cafe_turtle/build/lib/cafe_turtle
+copying cafe_turtle/client_manager.py -> /pv/ros2_ws/build/cafe_turtle/build/lib/cafe_turtle
+running install
+running install_lib
+copying /pv/ros2_ws/build/cafe_turtle/build/lib/cafe_turtle/cafe_controller.py -> /pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle
+copying /pv/ros2_ws/build/cafe_turtle/build/lib/cafe_turtle/client_manager.py -> /pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle
+byte-compiling /pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle/cafe_controller.py to cafe_controller.cpython-310.pyc
+byte-compiling /pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle/client_manager.py to client_manager.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/cafe_turtle/cafe_turtle.egg-info to /pv/ros2_ws/install/cafe_turtle/lib/python3.10/site-packages/cafe_turtle-0.0.0-py3.10.egg-info
+running install_scripts
+Installing cafe_controller script to /pv/ros2_ws/install/cafe_turtle/lib/cafe_turtle
+writing list of installed files to '/pv/ros2_ws/build/cafe_turtle/install.log'
